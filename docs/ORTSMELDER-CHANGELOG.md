@@ -3,6 +3,17 @@
 > Änderungen mit Datum, Grund und Prüfung, das Neueste oben. Aktueller Stand:
 > [`ORTSMELDER-HANDOVER.md`](ORTSMELDER-HANDOVER.md).
 
+## 2026-12-29: Abhängigkeiten mit Sicherheitslücken angehoben
+
+- **Was:** Mongoose 8 → 9.13.7 (MongoDB-Treiber 6.20 → 7.9.1), zod 3 → 4.6.7, Vitest 3 → 4.1.12, Vite 7.3.8; `overrides` für
+  `minimatch` und `glob` (indirekt über `@vue/test-utils`). Lockfile neu erzeugt. Kein Quelltext geändert.
+- **Warum:** GitHub meldete 23 Lücken, 5 davon kritisch. Im Betrieb selbst betroffen: MongoDB-Treiber, Mongoose und zod.
+- **Wie geprüft (gemessen):** `./pruefen.sh`: 195 Tests bestanden (davon 74 gegen echtes MongoDB 7, 32 im Browser), axe 18 Prüfungen
+  ohne Verstoß. `npm audit`: 0.
+- **Falle:** npm 10 bricht beim Neuerzeugen des Lockfiles ab („reading 'edgesOut'“); mit `npx npm@11 install --package-lock-only`
+  geht es, `npm ci` mit npm 10 liest das Ergebnis.
+- **Rückweg:** `git revert`.
+
 ## 2026-11-06: Das Projekt heißt jetzt Ortsmelder
 
 - **Was:** Neuer Name in Oberfläche, Texten, Tests, Medien, Docs, Paketen und Umgebungsvariablen (`OM_…`, Cookie

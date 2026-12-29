@@ -4,7 +4,7 @@
 > [`ORTSMELDER-CHANGELOG.md`](ORTSMELDER-CHANGELOG.md), eingetragen in [`SSOT-INDEX.md`](SSOT-INDEX.md).
 > Geschrieben für jemanden ohne Vorwissen. Gemessenes ist belegt unter `nachweis/`, alles andere als Annahme markiert.
 >
-> **Stand:** 2026-11-06
+> **Stand:** 2026-12-29
 
 ## 1. Auf einen Blick
 
@@ -12,7 +12,7 @@ Bürgerinnen und Bürger melden einen Mangel im öffentlichen Raum mit Kategorie
 dem sie den Stand sehen. Eine Verwaltung sieht Liste, Karte und Kennzahlen, setzt den Stand und antwortet. Die Stadt
 „Musterstadt“ und alle Meldungen sind erfunden.
 
-Stapel: Vue 3 (Vite, Vitest), Node.js 22 (Express 5), MongoDB 7 (Mongoose), Docker Compose. Lizenz EUPL-1.2.
+Stapel: Vue 3 (Vite, Vitest), Node.js 22 (Express 5), MongoDB 7 (Mongoose 9), Docker Compose. Lizenz EUPL-1.2.
 
 ## 2. Rechner und Zugang
 
